@@ -1,0 +1,21 @@
+{
+  "servers": [
+    {
+      "ip": "192.0.2.10",
+      "name": "示例服务器",
+      "sub": "替换为你的 Linux 服务器",
+      "ssh_user": "root",
+      "ssh_pass": "你的密码",
+      "sudo_mode": "none",
+      "services": [
+        {"id": "nginx", "label": "Web 服务", "type": "systemd", "port": "80/443"},
+        {"id": "redis", "label": "缓存容器", "type": "docker", "port": "6379"}
+      ]
+    }
+  ],
+  "net_ports": {"192.0.2.10": [22, 80, 443, 6379]},
+  "network_devices": [
+    {"name": "示例摄像头", "ip": "192.0.2.90", "ports": [80, 554], "ping": false}
+  ],
+  "ntp_checks": []
+}

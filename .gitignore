@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+/opsdeck_config.json
+/ddg_config.json
+/build/
+/dist/
+/dist-linux/
